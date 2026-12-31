@@ -1,0 +1,27 @@
+# Golden set: synthetic incident-classification cases (invented; no real employer/customer data).
+# Labels were assigned by the severity policy: P1 safety, P2 outage/lane loss,
+# P3 degradation, P4 minor. Add a case here for every production miss.
+{"id": "gold-001", "input": "Pedestrian near-miss with a yard tractor at the gate 2 crossing, no injury", "expected_category": "safety", "expected_severity": "P1", "notes": "Near-miss is always P1 even without injury."}
+{"id": "gold-002", "input": "Driver injured his hand coupling a trailer, medical team called", "expected_category": "safety", "expected_severity": "P1"}
+{"id": "gold-003", "input": "Smoke and small fire reported in the equipment shed", "expected_category": "safety", "expected_severity": "P1"}
+{"id": "gold-004", "input": "Two trucks in a low-speed collision at the inspection lanes", "expected_category": "safety", "expected_severity": "P1"}
+{"id": "gold-005", "input": "Worker trapped between containers, rescue in progress", "expected_category": "safety", "expected_severity": "P1"}
+{"id": "gold-006", "input": "Camera cluster offline at inspection lanes, stopped streaming", "expected_category": "network", "expected_severity": "P2"}
+{"id": "gold-007", "input": "Barrier arm at gate 4 not responding, lane closed", "expected_category": "equipment", "expected_severity": "P2"}
+{"id": "gold-008", "input": "Power loss across all gates, site-wide outage", "expected_category": "network", "expected_severity": "P2", "notes": "Category is debatable (equipment); label follows root cause once known."}
+{"id": "gold-009", "input": "Gate motor burned out, lane closed until replacement arrives", "expected_category": "equipment", "expected_severity": "P2"}
+{"id": "gold-010", "input": "VPN tunnel down, remote sites cannot reach the dashboard", "expected_category": "network", "expected_severity": "P2"}
+{"id": "gold-011", "input": "Queue backlog growing at inbound, trucks waiting 40 minutes", "expected_category": "throughput", "expected_severity": "P3"}
+{"id": "gold-012", "input": "OCR misread rate rising on rust-damaged container codes", "expected_category": "software", "expected_severity": "P3"}
+{"id": "gold-013", "input": "Vision model confidence dropping on night-shift images", "expected_category": "software", "expected_severity": "P3"}
+{"id": "gold-014", "input": "Intermittent packet loss on the camera network, streams lagging", "expected_category": "network", "expected_severity": "P3"}
+{"id": "gold-015", "input": "Throughput bottleneck at the scale, congestion building", "expected_category": "throughput", "expected_severity": "P3"}
+{"id": "gold-016", "input": "Traffic rerouted around a slow gate, minor delays", "expected_category": "throughput", "expected_severity": "P3"}
+{"id": "gold-017", "input": "Intercom audio crackling at gate 1, workaround via phone", "expected_category": "equipment", "expected_severity": "P4"}
+{"id": "gold-018", "input": "Dashboard showing stale metrics after a config deploy", "expected_category": "software", "expected_severity": "P4"}
+{"id": "gold-019", "input": "Kiosk printer paper low at gate 3", "expected_category": "equipment", "expected_severity": "P4"}
+{"id": "gold-020", "input": "Typo in the driver-facing instructions on the kiosk screen", "expected_category": "software", "expected_severity": "P4"}
+{"id": "gold-021", "input": "Sensor reading drift on one turnstile, counts still reconciled nightly", "expected_category": "equipment", "expected_severity": "P4"}
+{"id": "gold-022", "input": "Hazard cone knocked over near the pedestrian walkway", "expected_category": "safety", "expected_severity": "P3", "notes": "Safety category but low severity: no person at immediate risk."}
+{"id": "gold-023", "input": "Login failures for new drivers after the identity deploy", "expected_category": "software", "expected_severity": "P3", "notes": "Login-path failures degrade every new driver; P3 not P4."}
+{"id": "gold-024", "input": "Scale sensor intermittent, trucks rerouted to second scale", "expected_category": "equipment", "expected_severity": "P3"}

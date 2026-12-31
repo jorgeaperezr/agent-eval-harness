@@ -1,0 +1,20 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-eval-harness"
+version = "0.1.0"
+description = "Evaluation harness for LLM/agent classifiers: golden sets, severity-aware scoring, LLM-as-judge interface, regression gates for CI"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Jorge Perez" }]
+keywords = ["llm-evaluation", "ai-agents", "golden-set", "llm-as-judge", "regression-testing"]
+dependencies = []
+
+[project.scripts]
+agent-eval = "agent_eval.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
